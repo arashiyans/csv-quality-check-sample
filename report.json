@@ -1,0 +1,26 @@
+{
+  "columns": [
+    "sku",
+    "description",
+    "quantity"
+  ],
+  "rows_kept": 2,
+  "issues": [
+    {
+      "line": 4,
+      "reason": "duplicate_row"
+    },
+    {
+      "line": 5,
+      "reason": "missing_required_value",
+      "columns": [
+        "quantity"
+      ]
+    },
+    {
+      "line": 6,
+      "reason": "wrong_column_count",
+      "actual": 4
+    }
+  ]
+}
